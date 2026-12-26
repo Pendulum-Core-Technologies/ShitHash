@@ -39,4 +39,4 @@ editor.ScriptSaveRequested:InvokeServer({
 	Comments = data.Comments,
 })
 editor.CloseScript:InvokeServer(target)
-print("done")
+print("shitted the hash")
