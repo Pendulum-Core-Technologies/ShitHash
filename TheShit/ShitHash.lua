@@ -23,7 +23,7 @@ high += Vector2.new(1000, 1000)
 
 for i = 1, amount do
 	table.insert(data.Comments, {
-		Name = "hashed lulz",
+		Name = "hashed lulz", -- comment message (if u wanna change it)
 		Position = Vector2.new(math.random(low.X // 1, high.X // 1), math.random(low.Y // 1, high.Y // 1)),
 		Size = Vector2.new(math.random(5000, 5000), math.random(5000, 5000)),
 		Color = Color3.fromRGB(math.random(0, 255), math.random(0, 255), math.random(0, 255)),
