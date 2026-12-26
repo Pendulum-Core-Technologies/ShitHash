@@ -1,5 +1,6 @@
 # ShitHash
-**ShitHash** is the first public hashing algorithm for RetroStudio!
+**ShitHash** is the first public hashing algorithm for RetroStudio!<p>
+  Current version: ``v1.1``
 
 <img src="Images/shitbanner.png" width="750">
 
