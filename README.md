@@ -11,3 +11,4 @@ We spam sections (the resizable comment box) in your script, causihg it to run s
 ```lua
 loadstring(game:HttpGet("https://raw.githubusercontent.com/Pendulum-Core-Technologies/ShitHash/refs/heads/main/TheShit/ShitHash.lua"))()
 ```
+Running it as a loadstring requires a script named "Script" in Workspace. You can change this if you just copy and paste the script instead.
