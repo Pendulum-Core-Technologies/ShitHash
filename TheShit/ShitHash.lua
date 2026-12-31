@@ -3,7 +3,7 @@ local rs = storage:WaitForChild("_RetroStudio")
 local editor = rs.Remotes.ScriptEditor
 local scriptservice = require(rs.ScriptService)
 
-local target = game:GetService("ServerScriptService"):WaitForChild("YOUR SCRIPT HERE") -- The target script! Change this.
+local target = game:GetService("Workspace"):WaitForChild("YOUR SCRIPT HERE") -- The target script! Change this.
 local amount = 4000 -- This determines how many sections are made and how much you want it to lag!
 
 local data = scriptservice.loadScript(target:GetAttribute("VisualSource"))
